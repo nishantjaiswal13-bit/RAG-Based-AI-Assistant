@@ -1,0 +1,11 @@
+.env
+.venv/
+.model-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/vectorstore/*
+!data/vectorstore/.gitkeep
+data/documents/*
+!data/documents/.gitkeep
+logs/*.log
